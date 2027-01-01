@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://dominion-qd4goqmjd-hazem191s-projects.vercel.app/api/:path*" }
+  ],
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=60, must-revalidate" } ] },
+    { "source": "/vendor/(.*)", "headers": [ { "key": "Cache-Control", "value": "public, max-age=3600" } ] },
+    { "source": "/(.*)", "headers": [ { "key": "X-Content-Type-Options", "value": "nosniff" } ] }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "DOMINION · دومينيون",
+  "short_name": "DOMINION",
+  "description": "لعبة سيطرة استراتيجية بالأدوار لـ٤–٦ لاعبين على موبايلاتهم.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05080f",
+  "theme_color": "#05080f",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "/assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
